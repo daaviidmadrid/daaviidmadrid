@@ -3,7 +3,9 @@
 </p>
 
 <h2 align="center">Software Developer · Computer Engineering Graduate</h2>
+
 <h3 align="center">M.Sc. in Machine Learning &amp; Cybersecurity</h3>
+
 <p align="center"><strong>Universitat Politècnica de Catalunya (UPC)</strong></p>
 
 <p align="center">
@@ -111,16 +113,6 @@ I'm a **Computer Engineering graduate from the University of Barcelona**, curren
 
 ### 04 / Things I've Built
 
-#### [MILK10k — Fairness-Aware Skin Lesion Classification](https://github.com/daaviidmadrid/milk10k-fairness-skin-lesion-classification)
-
-Research on **multimodal self-supervised learning**, Vision Transformers and fairness-aware evaluation for skin lesion classification. Investigates model performance and subgroup consistency across skin tone, sex and age.
-
-`Python` · `PyTorch` · `Computer Vision` · `Self-Supervised Learning`
-
-<p align="center">
-  <a href="https://github.com/daaviidmadrid/milk10k-fairness-skin-lesion-classification"><img src="https://raw.githubusercontent.com/daaviidmadrid/milk10k-fairness-skin-lesion-classification/main/assets/results_summary1.png" alt="MILK10k research results" width="82%" /></a>
-</p>
-
 #### [Tarvia — AI-Powered SOC Triage Agent](https://github.com/tarvia-soc/soc-triage-agent)
 
 Collaborative hackathon project developed at **UAB The Hack 2026**: an AI agent for **Tier-1 SOC alert triage**, evidence-backed investigation, incident escalation and human-approved response.
@@ -128,7 +120,34 @@ Collaborative hackathon project developed at **UAB The Hack 2026**: an AI agent 
 `Python` · `FastAPI` · `LLMs` · `Security Operations` · `SIEM`
 
 <p align="center">
-  <a href="https://github.com/tarvia-soc/soc-triage-agent"><img src="https://raw.githubusercontent.com/tarvia-soc/soc-triage-agent/main/docs/screenshots/queue.png" alt="Tarvia SOC alert queue" width="82%" /></a>
+  <a href="https://github.com/tarvia-soc/soc-triage-agent"><img src="assets/tarvia-preview.png" alt="Tarvia SOC alert queue: overview and prioritized alerts" width="88%" /></a>
+</p>
+
+#### [Credit Card Fraud — Hybrid Ensemble for Transaction Risk Ranking](https://github.com/daaviidmadrid/credit-card-fraud)
+
+Kaggle-based study of **credit card fraud detection under severe class imbalance**. Combines fold-local statistical risk models, gradient boosting, RealMLP and a neural GLM offset through multi-stage rank and logit blending. The final ensemble achieved **0.951206 mean cross-validation ROC-AUC** on five aligned folds.
+
+`Python` · `PyTorch` · `LightGBM` · `CatBoost` · `RealMLP` · `Ensemble Learning` · `Fraud Detection`
+
+<p align="center">
+  <a href="https://daaviidmadrid.github.io/credit-card-fraud/docs/">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/daaviidmadrid/credit-card-fraud/main/docs/assets/ensemble-architecture.svg#still" />
+      <img src="https://raw.githubusercontent.com/daaviidmadrid/credit-card-fraud/main/docs/assets/ensemble-architecture.svg" alt="Animated architecture of the credit card fraud detection ensemble" width="88%" />
+    </picture>
+  </a>
+</p>
+
+<p align="center"><a href="https://daaviidmadrid.github.io/credit-card-fraud/docs/">Explore the interactive architecture →</a></p>
+
+#### [MILK10k — Fairness-Aware Skin Lesion Classification](https://github.com/daaviidmadrid/milk10k-fairness-skin-lesion-classification)
+
+Research on **multimodal self-supervised learning**, Vision Transformers and fairness-aware evaluation for skin lesion classification. Investigates model performance and subgroup consistency across skin tone, sex and age.
+
+`Python` · `PyTorch` · `Computer Vision` · `Self-Supervised Learning`
+
+<p align="center">
+  <a href="https://github.com/daaviidmadrid/milk10k-fairness-skin-lesion-classification"><img src="https://raw.githubusercontent.com/daaviidmadrid/milk10k-fairness-skin-lesion-classification/main/assets/results_summary.png" alt="MILK10k research results: discrimination, demographic fairness and composite score" width="88%" /></a>
 </p>
 
 ---
